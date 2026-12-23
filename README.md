@@ -1,6 +1,12 @@
 # Python Backend Basics: Build the ShopStream API
 
-Source code for the free course **[Python Backend Basics: Build the ShopStream API](https://systemdrd.com/courses/python-backend-basics-build-the-shopstream-api/)** on systemdrd.com — step 0 of the free ShopStream path.
+**Ship a backend that survives SQL injection, overselling and buggy pricing, because you caused all three first.**
+
+[![course: free](https://img.shields.io/badge/course-free-16703E?style=flat-square)](https://systemdrd.com/courses/python-backend-basics-build-the-shopstream-api/?utm_source=github&utm_medium=readme&utm_campaign=shopstream-python-onramp) [![systemdrd.com: ShopStream path](https://img.shields.io/badge/systemdrd.com-ShopStream_path-18181B?style=flat-square)](https://systemdrd.com/courses/python-backend-basics-build-the-shopstream-api/?utm_source=github&utm_medium=readme&utm_campaign=shopstream-python-onramp)
+
+### [Start the free course →](https://systemdrd.com/courses/python-backend-basics-build-the-shopstream-api/?utm_source=github&utm_medium=readme&utm_campaign=shopstream-python-onramp)
+
+Source code for the free course **[Python Backend Basics: Build the ShopStream API](https://systemdrd.com/courses/python-backend-basics-build-the-shopstream-api/?utm_source=github&utm_medium=readme&utm_campaign=shopstream-python-onramp)** on systemdrd.com — step 0 of the free ShopStream path.
 
 Six lessons take you from a first FastAPI endpoint to a production-ready service with a public URL. Every lesson builds something, breaks it on purpose and measures the result: SQL injection against a string-built query, 50 buyers racing for 10 items, a float-based pricing bug, a 1.7 GB Docker image, and a deploy with a database password that isn't in the code.
 
@@ -52,6 +58,14 @@ docker compose -p shopstream-api down
 | `Dockerfile`, `gunicorn.conf.py`, `compose.yaml` | multi-stage image, production server, stack |
 | `tests/` | 17 tests (unit and API against a throwaway database) |
 | `tools/` | demos, checks, the buggy pricing module for Day 4 |
+
+## Take the free course
+
+The lessons explain the why behind every script here, with diagrams, a guide and a challenge. Day 1 is open to everyone; a free account opens the rest.
+
+### [Start on systemdrd.com →](https://systemdrd.com/courses/python-backend-basics-build-the-shopstream-api/?utm_source=github&utm_medium=readme&utm_campaign=shopstream-python-onramp)
+
+[All courses](https://systemdrd.com/courses/?utm_source=github&utm_medium=readme&utm_campaign=shopstream-python-onramp) · [Free lessons in every course](https://systemdrd.com/trial-lessons/?utm_source=github&utm_medium=readme&utm_campaign=shopstream-python-onramp)
 
 ## License
 
